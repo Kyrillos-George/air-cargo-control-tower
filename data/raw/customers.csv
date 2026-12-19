@@ -1,0 +1,41 @@
+customer_id,customer_name,segment,country,credit_limit_usd
+CUST-001,Customer 01 Trading,E-commerce,SA,50000
+CUST-002,Customer 02 Trading,Pharma,SA,25000
+CUST-003,Customer 03 Trading,Pharma,EG,100000
+CUST-004,Customer 04 Trading,Forwarder,SA,50000
+CUST-005,Customer 05 Trading,Forwarder,GB,100000
+CUST-006,Customer 06 Trading,Forwarder,GB,10000
+CUST-007,Customer 07 Trading,E-commerce,TR,100000
+CUST-008,Customer 08 Trading,Pharma,DE,50000
+CUST-009,Customer 09 Trading,Forwarder,SA,100000
+CUST-010,Customer 10 Trading,E-commerce,DE,100000
+CUST-011,Customer 11 Trading,E-commerce,GB,50000
+CUST-012,Customer 12 Trading,E-commerce,DE,10000
+CUST-013,Customer 13 Trading,Direct shipper,EG,50000
+CUST-014,Customer 14 Trading,Pharma,EG,10000
+CUST-015,Customer 15 Trading,Direct shipper,TR,50000
+CUST-016,Customer 16 Trading,E-commerce,SA,50000
+CUST-017,Customer 17 Trading,Forwarder,GB,10000
+CUST-018,Customer 18 Trading,Direct shipper,GB,25000
+CUST-019,Customer 19 Trading,Pharma,EG,25000
+CUST-020,Customer 20 Trading,Forwarder,AE,100000
+CUST-021,Customer 21 Trading,Forwarder,AE,25000
+CUST-022,Customer 22 Trading,Forwarder,DE,10000
+CUST-023,Customer 23 Trading,Forwarder,DE,50000
+CUST-024,Customer 24 Trading,Pharma,DE,25000
+CUST-025,Customer 25 Trading,Forwarder,DE,100000
+CUST-026,Customer 26 Trading,Pharma,AE,10000
+CUST-027,Customer 27 Trading,Direct shipper,DE,100000
+CUST-028,Customer 28 Trading,Forwarder,TR,50000
+CUST-029,Customer 29 Trading,Direct shipper,EG,50000
+CUST-030,Customer 30 Trading,Direct shipper,SA,10000
+CUST-031,Customer 31 Trading,Direct shipper,DE,100000
+CUST-032,Customer 32 Trading,E-commerce,GB,25000
+CUST-033,Customer 33 Trading,Pharma,TR,25000
+CUST-034,Customer 34 Trading,E-commerce,DE,10000
+CUST-035,Customer 35 Trading,Forwarder,SA,25000
+CUST-036,Customer 36 Trading,E-commerce,SA,50000
+CUST-037,Customer 37 Trading,Direct shipper,TR,100000
+CUST-038,Customer 38 Trading,Forwarder,AE,50000
+CUST-039,Customer 39 Trading,Direct shipper,EG,25000
+CUST-040,Customer 40 Trading,Forwarder,SA,50000
